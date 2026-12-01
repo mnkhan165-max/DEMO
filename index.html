@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SERENE STUDIO &amp; EVENTS | Luxury Events &amp; Live Photo Magnets, Mumbai</title>
+  <meta name="description" content="Serene Studio & Events, Mumbai. Luxury event planning, decor, photography and live photo-magnet experiences that turn moments into memories." />
+  <meta name="theme-color" content="#07060b" />
+  <meta property="og:title" content="SERENE STUDIO & EVENTS" />
+  <meta property="og:description" content="We turn moments into memories. Luxury events and live photo-magnet experiences, Mumbai." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-ring"></div>
+  <img src="media/logo.png" alt="" />
+</div>
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#hero" class="brand" aria-label="Serene Studio and Events">
+    <span class="brand-main">SERENE</span>
+    <span class="brand-sub">STUDIO &amp; EVENTS</span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#signature">Signature</a>
+    <a href="#experience">Experience</a>
+    <a href="#showcase">Reels</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact" class="nav-cta">Enquire</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-media" data-speed="0.2">
+    <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="media/still-venue.jpg">
+      <source src="media/hero-bg.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-fallback"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+  <div class="hero-rings" aria-hidden="true"><i class="ring r1"></i><i class="ring r2"></i><i class="ring r3"></i></div>
+
+  <div class="hero-content">
+    <p class="eyebrow reveal">Mumbai &middot; Luxury Events &middot; Live Photo Magnets</p>
+    <h1 class="reveal d1">We turn moments<br />into <em>memories.</em></h1>
+    <p class="lead reveal d2">From stunning events to personalized photo-magnet experiences, we bring your stories to life with creativity, elegance and a touch of magic.</p>
+    <div class="btn-row reveal d3">
+      <a href="#experience" class="btn btn-gold">Explore Our Experience</a>
+      <a href="#contact" class="btn btn-ghost">Plan Your Event</a>
+    </div>
+  </div>
+
+  <!-- floating 3D reel cards -->
+  <div class="reels3d" id="reels3d" aria-hidden="true">
+    <div class="rcard rc1" style="--d:50;--z:-70px;--ry0:22deg">
+      <video muted loop playsinline preload="none" poster="media/still-celebration.jpg" data-src="media/hero-celebration.mp4"></video>
+      <span>Celebrations</span>
+    </div>
+    <div class="rcard rc2" style="--d:90;--z:90px;--ry0:0deg">
+      <video muted loop playsinline preload="none" poster="media/still-process.jpg" data-src="media/reel-process.mp4"></video>
+      <span>The Craft</span>
+    </div>
+    <div class="rcard rc3" style="--d:40;--z:-50px;--ry0:-22deg">
+      <video muted loop playsinline preload="none" poster="media/still-experience.jpg" data-src="media/reel-experience.mp4"></video>
+      <span>Live Experience</span>
+    </div>
+  </div>
+
+  <a href="#signature" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Event Planning</span><i>&#9670;</i><span>Decor &amp; Styling</span><i>&#9670;</i><span>Live Photo Magnets</span><i>&#9670;</i><span>Photography &amp; Videography</span><i>&#9670;</i><span>Corporate Services</span><i>&#9670;</i><span>Handmade Candles</span><i>&#9670;</i>
+    <span>Event Planning</span><i>&#9670;</i><span>Decor &amp; Styling</span><i>&#9670;</i><span>Live Photo Magnets</span><i>&#9670;</i><span>Photography &amp; Videography</span><i>&#9670;</i><span>Corporate Services</span><i>&#9670;</i><span>Handmade Candles</span><i>&#9670;</i>
+  </div>
+</div>
+
+<!-- ============ 2. SIGNATURE ============ -->
+<section class="section signature" id="signature">
+  <div class="wrap two-col">
+    <div class="copy">
+      <p class="eyebrow reveal">The Serene Signature</p>
+      <h2 class="reveal d1">A keepsake that<br /><em>lives on the fridge.</em></h2>
+      <blockquote class="quote reveal d2">&ldquo;Some people collect memories. I turn them into magnets.&rdquo;</blockquote>
+      <p class="reveal d2">Serene Studio &amp; Events creates celebrations people remember, and gives them something real to hold on to. Our signature photo magnets turn a single smile at your event into a premium keepsake, printed, finished and handed over right at the event.</p>
+      <ul class="ticks reveal d3">
+        <li>Live Event Photo Magnet Experience</li>
+        <li>Customized Photo Magnets &amp; keepsakes</li>
+        <li>Full event planning, decor &amp; styling</li>
+      </ul>
+    </div>
+
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="orbit o1"></div>
+      <div class="orbit o2"></div>
+      <div class="glow"></div>
+
+      <div class="magnet m1" data-depth="60"><div class="flip">
+        <div class="face front"><div class="photo"><img src="media/still-experience.jpg" alt="" style="object-position:50% 22%" /></div><span class="cap">Together</span></div>
+        <div class="face back"><b>SERENE</b><small>STUDIO &amp; EVENTS</small></div>
+      </div></div>
+
+      <div class="magnet m2" data-depth="110"><div class="flip">
+        <div class="face front"><div class="photo"><img src="media/still-magnet.jpg" alt="" style="object-position:50% 30%" /></div><span class="cap">Celebrate</span></div>
+        <div class="face back"><b>SERENE</b><small>STUDIO &amp; EVENTS</small></div>
+      </div></div>
+
+      <div class="magnet m3" data-depth="30"><div class="flip">
+        <div class="face front"><div class="photo"><img src="media/still-celebration.jpg" alt="" style="object-position:50% 35%" /></div><span class="cap">Forever</span></div>
+        <div class="face back"><b>SERENE</b><small>STUDIO &amp; EVENTS</small></div>
+      </div></div>
+
+      <div class="magnet m4" data-depth="90"><div class="flip">
+        <div class="face front"><div class="photo"><img src="media/still-guest.jpg" alt="" style="object-position:50% 30%" /></div><span class="cap">Memories</span></div>
+        <div class="face back"><b>SERENE</b><small>STUDIO &amp; EVENTS</small></div>
+      </div></div>
+    </div>
+  </div>
+  <p class="hint reveal">Move your mouse or finger over the magnets. They turn around.</p>
+</section>
+
+<!-- ============ 3. EXPERIENCE ============ -->
+<section class="section experience" id="experience">
+  <div class="wrap">
+    <div class="center-head">
+      <p class="eyebrow reveal">Live Photo-Magnet Experience</p>
+      <h2 class="reveal d1">Three steps. One <em>unforgettable</em> keepsake.</h2>
+    </div>
+
+    <div class="steps">
+      <article class="step tilt reveal">
+        <div class="step-img"><img src="media/still-flyer.jpg" alt="Live Photo Fridge Magnets signage" loading="lazy" style="object-position:50% 22%" /><span class="num">01</span></div>
+        <h3>Capture</h3>
+        <p>Guests step up to our live photo stall and we capture the moment: the laughter, the hugs, the real expressions.</p>
+      </article>
+      <article class="step tilt reveal d1">
+        <div class="step-img"><img src="media/still-press.jpg" alt="Photo magnet being pressed by hand" loading="lazy" style="object-position:50% 55%" /><span class="num">02</span></div>
+        <h3>Create</h3>
+        <p>Right at the event, the photograph is printed, cut and punched, then pressed by hand into a personalized fridge magnet.</p>
+      </article>
+      <article class="step tilt reveal d2">
+        <div class="step-img"><img src="media/still-magnet.jpg" alt="Guest holding her photo magnet" loading="lazy" style="object-position:50% 30%" /><span class="num">03</span></div>
+        <h3>Take Home</h3>
+        <p>Each guest leaves with a premium memento of your celebration, ready in about 15 minutes, a small piece of the evening that stays with them.</p>
+      </article>
+    </div>
+
+    <div class="center-cta reveal">
+      <a href="#" class="btn btn-gold" data-wa="Hello Serene Studio & Events! I'd like to book the Live Photo-Magnet Experience for my event.">Book the Live Experience</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. SHOWCASE: 3D REEL CAROUSEL ============ -->
+<section class="section showcase" id="showcase">
+  <div class="wrap">
+    <div class="center-head">
+      <p class="eyebrow reveal">Event Showcase</p>
+      <h2 class="reveal d1">See the evening <em>come alive.</em></h2>
+      <p class="sub reveal d2">Real events. Real guests. Swipe through our reels and tap the centre one to watch with sound.</p>
+    </div>
+
+    <div class="carousel reveal" id="carousel">
+      <div class="car-stage" id="carStage">
+        <button class="reel" data-title="The Craft" data-text="From printed photo to finished magnet, made live in front of your guests.">
+          <video muted loop playsinline preload="none" poster="media/still-process.jpg" data-src="media/reel-process.mp4"></video>
+        </button>
+        <button class="reel" data-title="The Celebration" data-text="Birthdays and parties come alive with decor, sparkle and a live magnet stall.">
+          <video muted loop playsinline preload="none" poster="media/still-celebration.jpg" data-src="media/reel-celebration.mp4"></video>
+        </button>
+        <button class="reel" data-title="The Venue" data-text="Luxury venues, behind the scenes: the setup, the team and the evening unfolding.">
+          <video muted loop playsinline preload="none" poster="media/still-venue.jpg" data-src="media/reel-venue.mp4"></video>
+        </button>
+        <button class="reel" data-title="Live Photo Fridge Magnets" data-text="Guests of every age walk away with a keepsake they were a part of.">
+          <video muted loop playsinline preload="none" poster="media/still-experience.jpg" data-src="media/reel-experience.mp4"></video>
+        </button>
+      </div>
+      <div class="car-info">
+        <h3 id="carTitle"></h3>
+        <p id="carText"></p>
+        <div class="car-ctrl">
+          <button class="car-btn" id="carPrev" aria-label="Previous reel">&#8592;</button>
+          <div class="dots" id="carDots"></div>
+          <button class="car-btn" id="carNext" aria-label="Next reel">&#8594;</button>
+        </div>
+        <span class="sound-hint">Tap the centre reel for full screen &amp; sound</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="reel-modal" id="reelModal" aria-hidden="true">
+  <button class="lb-close" id="reelClose" aria-label="Close">&times;</button>
+  <video id="modalVideo" controls playsinline></video>
+</div>
+
+<!-- ============ 5. SERVICES ============ -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="center-head">
+      <p class="eyebrow reveal">Our Services</p>
+      <h2 class="reveal d1">Everything your event <em>deserves.</em></h2>
+    </div>
+
+    <div class="svc-grid">
+      <a href="#" class="svc tilt reveal" data-wa="Hello Serene Studio & Events! I'd like to know more about Event Planning & Management."><span>01</span><h3>Event Planning &amp; Management</h3><p>End-to-end planning, so you enjoy your own event.</p></a>
+      <a href="#" class="svc tilt reveal d1" data-wa="Hello Serene Studio & Events! I'd like to know more about Decor & Styling."><span>02</span><h3>Decor &amp; Styling</h3><p>Immersive setups, lighting and styling with a luxury finish.</p></a>
+      <a href="#" class="svc tilt reveal d2" data-wa="Hello Serene Studio & Events! I'd like to know more about Corporate Services."><span>03</span><h3>Corporate Services</h3><p>Polished brand evenings, launches and team celebrations.</p></a>
+      <a href="#" class="svc tilt reveal" data-wa="Hello Serene Studio & Events! I'd like to know more about Photography & Videography."><span>04</span><h3>Photography &amp; Videography</h3><p>Cinematic coverage that captures the feeling, not just the faces.</p></a>
+      <a href="#" class="svc tilt reveal d1 featured" data-wa="Hello Serene Studio & Events! I'd like to know more about the Live Photo Stall & Fridge Magnets."><span>05</span><h3>Live Photo Stall &amp; Fridge Magnets</h3><p>Our signature: personalized photo magnets made live for every guest.</p></a>
+      <a href="#" class="svc tilt reveal d2" data-wa="Hello Serene Studio & Events! I'd like to know more about Makeup Services."><span>06</span><h3>Makeup Services</h3><p>Camera-ready, long-lasting looks for the big day.</p></a>
+      <a href="#" class="svc tilt reveal" data-wa="Hello Serene Studio & Events! I'd like to know more about Special Attractions."><span>07</span><h3>Special Attractions</h3><p>Unique experiences that give your guests something to talk about.</p></a>
+      <a href="#" class="svc tilt reveal d1" data-wa="Hello Serene Studio & Events! I'd like to know more about Handmade Candle Creations."><span>08</span><h3>Handmade Candle Creations</h3><p>Handcrafted candles, ideal as favours and gifts.</p></a>
+      <a href="#" class="svc tilt reveal d2" data-wa="Hello Serene Studio & Events! I'd like to know more about Catering Services."><span>09</span><h3>Catering Services</h3><p>Thoughtful menus to match the mood of your celebration.</p></a>
+      <a href="#" class="svc tilt reveal" data-wa="Hello Serene Studio & Events! I'd like to know more about Live Stalls & Experiences."><span>10</span><h3>Live Stalls &amp; Experiences</h3><p>Interactive stalls that keep guests engaged all evening.</p></a>
+      <a href="#" class="svc tilt reveal d1" data-wa="Hello Serene Studio & Events! I'd like to know more about Team Serene."><span>11</span><h3>Team Serene</h3><p>The people who make every detail feel effortless.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. GALLERY ============ -->
+<section class="section gallery" id="gallery">
+  <div class="wrap">
+    <div class="center-head">
+      <p class="eyebrow reveal">Gallery</p>
+      <h2 class="reveal d1">Magnets, setups &amp; <em>celebrations.</em></h2>
+      <p class="sub reveal d2">Moments from our real events. Tap any photo to view it larger.</p>
+    </div>
+
+    <div class="grid" id="grid">
+      <button class="tile t-tall reveal" data-title="Little guests, big smiles"><img src="media/still-experience.jpg" alt="Child showing her photo magnet" loading="lazy" style="object-position:50% 25%" /><em>Little guests, big smiles</em></button>
+      <button class="tile reveal d1" data-title="Made by hand, live"><img src="media/still-press.jpg" alt="Magnet press at work" loading="lazy" /><em>Made by hand, live</em></button>
+      <button class="tile reveal d2" data-title="Customized Photo Magnets"><img src="media/still-magnet.jpg" alt="Guest holding a photo magnet" loading="lazy" style="object-position:50% 35%" /><em>Customized Photo Magnets</em></button>
+      <button class="tile t-wide reveal" data-title="Luxury venues"><img src="media/still-venue.jpg" alt="Blue-lit luxury venue atrium" loading="lazy" style="object-position:50% 45%" /><em>Luxury venues</em></button>
+      <button class="tile t-tall reveal d1" data-title="Celebrations that sparkle"><img src="media/still-celebration.jpg" alt="Guest at a sparkle backdrop" loading="lazy" style="object-position:50% 30%" /><em>Celebrations that sparkle</em></button>
+      <button class="tile reveal d2" data-title="Live Photo Fridge Magnets"><img src="media/still-flyer.jpg" alt="Live Photo Fridge Magnets signage" loading="lazy" /><em>Live Photo Fridge Magnets</em></button>
+      <button class="tile reveal" data-title="Guest moments"><img src="media/still-guest.jpg" alt="Guest showing her magnets" loading="lazy" style="object-position:50% 30%" /><em>Guest moments</em></button>
+      <button class="tile reveal d1" data-title="After dark"><img src="media/still-night.jpg" alt="Venue lights at night" loading="lazy" /><em>After dark</em></button>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <div class="lb-body"><img id="lbImg" alt="" /><p id="lbTitle"></p></div>
+</div>
+
+<!-- ============ 7. CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap two-col">
+    <div class="copy">
+      <p class="eyebrow reveal">Contact</p>
+      <h2 class="reveal d1">Let's plan something <em>unforgettable.</em></h2>
+      <p class="reveal d2">Tell us about your event. We usually reply within the day.</p>
+
+      <div class="contact-list reveal d3">
+        <a href="https://wa.me/919136843072?text=Hello%20Serene%20Studio%20%26%20Events!%20I'd%20like%20to%20enquire%20about%20an%20event." target="_blank" rel="noopener" class="c-item">
+          <b>WhatsApp</b><span>+91 91368 43072</span>
+        </a>
+        <a href="tel:+919136843072" class="c-item"><b>Call</b><span>+91 91368 43072</span></a>
+        <a href="mailto:info@serenestudioevents.com" class="c-item"><b>Email</b><span>info@serenestudioevents.com</span></a>
+        <a href="https://www.instagram.com/serenestudio_events/" target="_blank" rel="noopener" class="c-item"><b>Instagram</b><span>@serenestudio_events</span></a>
+        <div class="c-item"><b>Location</b><span>Mumbai, Maharashtra, India</span></div>
+      </div>
+    </div>
+
+    <form class="enquiry reveal d1" id="enquiry" novalidate>
+      <h3>Quick Enquiry</h3>
+      <label>Your name<input type="text" id="fName" placeholder="Your name" required /></label>
+      <label>Event type
+        <select id="fType">
+          <option>Wedding</option><option>Birthday / Party</option><option>Corporate Event</option>
+          <option>Live Photo Magnet Stall</option><option>Customized Photo Magnets</option><option>Other</option>
+        </select>
+      </label>
+      <label>Event date<input type="date" id="fDate" /></label>
+      <label>Message<textarea id="fMsg" rows="3" placeholder="Tell us a little about your plan"></textarea></label>
+      <button type="submit" class="btn btn-gold">Send on WhatsApp</button>
+      <small>This opens WhatsApp with your message ready to send.</small>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <img class="foot-logo" src="media/logo.png" alt="Serene Studio and Events logo" loading="lazy" />
+  <p>We turn moments into memories.</p>
+  <p class="copy-line">&copy; <span id="year">2026</span> Serene Studio &amp; Events &middot; Mumbai, India</p>
+</footer>
+
+<a class="fab" href="https://wa.me/919136843072?text=Hello%20Serene%20Studio%20%26%20Events!" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.6 1.9 6.5L4 28l6.800-1.800a12 12 0 0 0 5.200 1.200c6.600 0 12-5.300 12-11.900S22.600 3 16 3zm0 21.800c-1.700 0-3.300-.5-4.700-1.300l-.4-.2-4 1.100 1.100-3.900-.3-.4a9.600 9.600 0 0 1-1.500-5.200C6.200 9.600 10.600 5.300 16 5.300s9.800 4.300 9.800 9.600-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.700-.8-2-.9-.3-.1-.5-.1-.7.100l-.9 1.100c-.2.200-.3.200-.6.100-1.600-.8-2.600-1.400-3.700-3.200-.3-.5.300-.5.800-1.500.1-.2 0-.4 0-.5l-.9-2.100c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300 1.800.8 2.500.8 3.400.7.600-.1 1.700-.7 1.900-1.400.2-.7.200-1.200.2-1.400-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script src="main.js"></script>
+</body>
+</html>
